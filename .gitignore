@@ -1,0 +1,6 @@
+node_modules
+dist
+public/media
+src/generated
+.DS_Store
+*.log
